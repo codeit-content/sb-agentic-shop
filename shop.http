@@ -1,0 +1,28 @@
+@base = http://localhost:8080
+
+### 사용자
+GET {{base}}/users/1
+
+### 상품 목록
+GET {{base}}/products
+
+### 재고
+GET {{base}}/products/1
+
+### 장바구니
+GET {{base}}/users/1/cart
+
+### 기존 주문 목록
+GET {{base}}/users/2/orders
+
+### 기존 주문 상세
+GET {{base}}/users/2/orders/1
+
+### 취소 전 노트 재고
+GET {{base}}/products/2
+
+### 기존 주문 취소
+POST {{base}}/users/2/orders/1/cancel
+
+### 취소 후 노트 재고
+GET {{base}}/products/2
