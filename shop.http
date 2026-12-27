@@ -1,0 +1,49 @@
+@base = http://localhost:8080
+
+### 사용자
+GET {{base}}/users/1
+
+### 상품 목록
+GET {{base}}/products
+
+### 재고
+GET {{base}}/products/1
+
+### 장바구니
+GET {{base}}/users/1/cart
+
+### 기존 주문 목록
+GET {{base}}/users/2/orders
+
+### 기존 주문 상세
+GET {{base}}/users/2/orders/1
+
+### 상품 등록
+POST {{base}}/products
+Content-Type: application/json
+
+{"name":"연필","price":500,"stock":20}
+
+### 상품 정보 교체
+PUT {{base}}/products/2
+Content-Type: application/json
+
+{"name":"노트","price":3500,"stock":2}
+
+### 노트 추가
+POST {{base}}/users/1/cart/2
+Content-Type: application/json
+
+{"quantity":1}
+
+### 노트 수량을 재고보다 크게 변경
+PUT {{base}}/users/1/cart/2
+Content-Type: application/json
+
+{"quantity":3}
+
+### 노트 삭제
+DELETE {{base}}/users/1/cart/2
+
+### 주문 생성 (3장 구현 후 실행)
+POST {{base}}/users/1/orders
