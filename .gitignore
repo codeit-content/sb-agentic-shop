@@ -1,7 +1,30 @@
+# Gradle and Java
 .gradle/
 build/
+/bin/
+out/
+*.class
+
+# IDE
 .idea/
 *.iml
-out/
-.DS_Store
+.classpath
+.project
+.settings/
+.vscode/
+
+# Local configuration
 .env
+.env.*
+!.env.example
+!.env.*.example
+http-client.private.env.json
+
+# Logs and JVM diagnostics
+*.log
+*.hprof
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
